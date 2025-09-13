@@ -12,4 +12,4 @@ Play against the computer and test your luck
 
 
 ## Screenshot
-![Screenshot](./screenshot.png)
+![Screenshot](./Screenshot.jpg)
