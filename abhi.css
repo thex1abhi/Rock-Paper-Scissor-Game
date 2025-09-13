@@ -1,0 +1,46 @@
+h2 {
+    background-color: black;
+    color: white;
+    height: 16vh;
+    width: 40vw;
+    margin-left: 30vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     font-size: 40px;
+    border-radius: 12px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container img {
+    height: 22vh;
+}
+
+#text {
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    margin-left: 32vw;
+   width: 30vw;
+    font-size: 26px;
+    border-radius: 12px;
+}
+.selected:hover{
+    opacity: 0.6;
+    cursor: pointer;
+  
+}
+.score {
+    display: flex;
+    justify-content: space-between;
+    width: 25vw;
+    font-size: 26px;
+    margin-left: 35vw;
+}
